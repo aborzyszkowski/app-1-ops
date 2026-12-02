@@ -5,12 +5,12 @@ pipeline {
             parallel {
                 stage('Counter-Strike 2') {
                     steps {
-                        powershell '.steam/porownanie/gracze.ps1 -AppId 730'
+                        powershell './steam/porownanie/gracze.ps1 -AppId 730'
                     }
                 }
                 stage('Dota 2') {
                     steps {
-                        powershell '.steam/porownanie/gracze.ps1 -AppId 570'
+                        powershell './steam/porownanie/gracze.ps1 -AppId 570'
                     }
                 }
             }
